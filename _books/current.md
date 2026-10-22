@@ -5,7 +5,7 @@ year: Current
 
 Currently, I am reading
 
-* Ben Bova, Empire Builders
+* Ben Bova, The Precipice
 * Robert Jordan, Winter's Heart
 
 Next up:
